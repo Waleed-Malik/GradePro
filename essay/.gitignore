@@ -1,0 +1,22 @@
+cat > .gitignore << 'EOF'
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model artifacts & logs
+models/
+training/artifacts/
+mlruns/
+data/grades.json
+
+# Vite / build outputs
+dist/
+EOF
